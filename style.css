@@ -1,0 +1,69 @@
+body {
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container {
+    background: #222;
+    padding: 2rem 3rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 20px #111;
+    text-align: center;
+}
+#clock-label {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    display: block;
+}
+.button-group {
+    margin-bottom: 1.5rem;
+}
+#start-btn {
+    background: #2ecc40;
+    color: #fff;
+    border: none;
+    padding: 0.7rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 0.5rem;
+    margin-left: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+#start-btn.stop {
+    background: #e74c3c;
+}
+#lap-btn, #start-btn {
+    font-weight: bold;
+}
+#lap-btn {
+    background: #3498db;
+    color: #fff;
+    border: none;
+    padding: 0.7rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+#lap-btn.reset {
+    background: #f1c40f;
+    color: #222;
+}
+#laps-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+#laps-list li {
+    background: #333;
+    margin-bottom: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 0.3rem;
+    font-size: 1.1rem;
+}
